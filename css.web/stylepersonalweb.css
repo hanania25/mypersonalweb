@@ -1,0 +1,36 @@
+body
+{
+	background-color: ivory;
+	font-family: Arial, sans-serif;
+	text-align: center;
+}
+h1
+{
+	color: darkolivegreen;
+}
+nav
+{
+	background-color: lemonchiffon;
+	padding: 15px;
+}
+nav a
+{
+	background-color: lemonchiffon;
+	color: darkolivegreen;
+	margin: 5px;
+	font-weight: bold;
+	display: inline-block;
+	text-decoration: none;
+	padding: 10px 18px;
+	border-radius: 8px;
+}
+nav a:hover 
+{
+	background-color: darkolivegreen;
+	color: white;
+}
+p
+{
+	color: olivedrab;
+	font-size: 16px;
+}
